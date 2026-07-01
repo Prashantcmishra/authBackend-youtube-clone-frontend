@@ -1,0 +1,84 @@
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.popup-box {
+  background: #212121;
+  border-radius: 10px;
+  padding: 36px 28px;
+  width: 100%;
+  max-width: 360px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.popup-box h2 {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+.popup-box input {
+  padding: 11px 14px;
+  border-radius: 5px;
+  border: 1px solid #444;
+  background: #121212;
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+}
+
+.popup-box input:focus {
+  border-color: #ff0000;
+}
+
+.popup-btn {
+  padding: 11px;
+  background: #ff0000;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.popup-btn:hover {
+  background: #cc0000;
+}
+
+.popup-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.popup-switch {
+  font-size: 13px;
+  color: #aaa;
+  text-align: center;
+}
+
+.popup-switch span {
+  color: #ff0000;
+  cursor: pointer;
+}
+
+.popup-error {
+  font-size: 13px;
+  color: #ff4444;
+  text-align: center;
+  margin: 0;
+}

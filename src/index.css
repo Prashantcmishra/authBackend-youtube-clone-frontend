@@ -1,0 +1,21 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: #fff;
+}
+
+/* Push page content above bottom nav on mobile */
+@media (max-width: 768px) {
+  .home-content,
+  .search-body,
+  .profile-body,
+  .watch-layout {
+    padding-bottom: 70px;
+  }
+}

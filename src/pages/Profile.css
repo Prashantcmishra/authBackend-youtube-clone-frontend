@@ -1,0 +1,265 @@
+.profile-page {
+  min-height: 100vh;
+  background: #0f0f0f;
+}
+
+.profile-body {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+/* ── Layout ── */
+.profile-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+/* ── Profile Card ── */
+.profile-card {
+  background: #1a1a1a;
+  border-radius: 12px;
+  padding: 30px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.profile-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #ff0000;
+  color: #fff;
+  font-size: 36px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.profile-name {
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+  margin: 0 0 4px;
+}
+
+.profile-email {
+  font-size: 14px;
+  color: #aaa;
+  margin: 0 0 24px;
+}
+
+/* Detail rows */
+.profile-details {
+  width: 100%;
+  border-top: 1px solid #272727;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-align: left;
+}
+
+.profile-detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.detail-label {
+  font-size: 13px;
+  color: #aaa;
+  flex-shrink: 0;
+}
+
+.detail-value {
+  font-size: 14px;
+  color: #fff;
+  font-weight: 500;
+  text-align: right;
+  word-break: break-all;
+}
+
+/* Logout */
+.logout-btn {
+  margin-top: 24px;
+  width: 100%;
+  padding: 11px;
+  background: transparent;
+  border: 1px solid #ff0000;
+  color: #ff0000;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.logout-btn:hover {
+  background: #ff0000;
+  color: #fff;
+}
+
+/* ── Password Card ── */
+.password-card {
+  background: #1a1a1a;
+  border-radius: 12px;
+  padding: 30px 24px;
+}
+
+.password-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  margin: 0 0 24px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #272727;
+}
+
+.password-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 13px;
+  color: #aaa;
+}
+
+.form-group input {
+  padding: 11px 14px;
+  background: #121212;
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+  border-color: #ff0000;
+}
+
+.pass-error {
+  font-size: 13px;
+  color: #ff4444;
+  margin: 0;
+  padding: 10px 14px;
+  background: rgba(255, 68, 68, 0.1);
+  border-radius: 6px;
+  border: 1px solid rgba(255, 68, 68, 0.2);
+}
+
+.pass-success {
+  font-size: 13px;
+  color: #4caf50;
+  margin: 0;
+  padding: 10px 14px;
+  background: rgba(76, 175, 80, 0.1);
+  border-radius: 6px;
+  border: 1px solid rgba(76, 175, 80, 0.2);
+}
+
+.change-pass-btn {
+  padding: 12px;
+  background: #ff0000;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.change-pass-btn:hover {
+  background: #cc0000;
+}
+
+.change-pass-btn:disabled {
+  background: #555;
+  cursor: not-allowed;
+}
+
+/* ── Skeleton ── */
+.profile-skeleton {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 40px 20px;
+}
+
+.sk-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #272727;
+  animation: pulse 1.5s infinite;
+}
+
+.sk-line {
+  height: 14px;
+  background: #272727;
+  border-radius: 4px;
+  animation: pulse 1.5s infinite;
+}
+
+.sk-line.long   { width: 200px; }
+.sk-line.medium { width: 150px; }
+.sk-line.short  { width: 100px; }
+
+@keyframes pulse {
+  0%   { opacity: 1;   }
+  50%  { opacity: 0.4; }
+  100% { opacity: 1;   }
+}
+
+/* ── Error ── */
+.profile-error {
+  text-align: center;
+  padding: 60px 20px;
+  color: #aaa;
+}
+
+.profile-error button {
+  margin-top: 14px;
+  padding: 9px 20px;
+  background: #ff0000;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* ── Responsive ── */
+@media (max-width: 700px) {
+  .profile-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-body {
+    padding: 20px 14px;
+  }
+
+  .profile-card,
+  .password-card {
+    padding: 22px 16px;
+  }
+}
